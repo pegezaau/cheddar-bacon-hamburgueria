@@ -158,3 +158,83 @@ footer b{color:#f2f0e4;font-family:'Fraunces',serif;font-size:18px}
 nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);flex-direction:column;padding:18px 24px;gap:16px;border-bottom:1px solid rgba(242,169,0,.35)}
 nav.open{display:flex}
 .menu-btn{display:block}
+.hero-grid,.contato-grid{grid-template-columns:1fr;gap:28px}
+.diff-grid,.steps,.info-row{grid-template-columns:1fr 1fr}
+section{padding:32px 0}
+.hero{padding:28px 0 26px}
+.hero-photo img{height:180px}
+}
+@media(max-width:560px){
+.diff-grid,.steps,.info-row{grid-template-columns:1fr}
+.hd .btn{display:none}
+.brand b{font-size:16px}
+.brand img{height:36px}
+.brand{gap:10px}
+.mrow{grid-template-columns:48px 1fr auto;gap:10px}
+.mrow .mthumb{width:48px;height:48px}
+.mrow h4{font-size:16px}
+.mrow .price{font-size:18px}
+.stepper button{width:30px;height:30px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#topo" aria-label="Cheddar Bacon Hamburgueria">
+      <img src="logo-cheddar.svg" alt="Logotipo Cheddar Bacon Hamburgueria">
+      <span><b>Cheddar Bacon</b><span>Hamburgueria &middot; Uberaba/MG</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+    <nav id="mainNav">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#como">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn fire" href="https://wa.me/5534997898790?text=Ol%C3%A1%2C%20Cheddar%20Bacon%20Hamburgueria%2C%20tudo%20bem%3F%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Pedir no WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Hamburgueria &middot; Uberaba/MG</span>
+      <h1>Cheddar, bacon e lanche <em>artesanal.</em></h1>
+      <p class="sub">Monte seu pedido no cardápio e envie direto no WhatsApp, sem aplicativo e sem cadastro.</p>
+      <p class="lead">A Cheddar Bacon Hamburgueria é de Uberaba/MG. Lanches artesanais com cheddar cremoso e bacon em fatias, e combos com fritas. Você escolhe, monta o pedido e manda no WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn fire" href="#cardapio"><span>Montar meu pedido</span></a>
+        <p class="micro">Pedido direto no WhatsApp. Pagamento por Pix.</p>
+      </div>
+      <div class="pills">
+        <span class="pill">Lanches a partir de R$ 20,00</span>
+        <span class="pill">Combos a partir de R$ 25,00</span>
+        <span class="pill">Acompanha ketchup e maionese Heinz</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="foto-lanche.svg" alt="Lanche com cheddar e bacon, foto ilustrativa">
+      <div class="ph-tag">Cheddar Bacon Hamburgueria &middot; Uberaba/MG</div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="cardapio">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Cardápio</span>
+      <h2>Escolha, monte o pedido e <em>envie no WhatsApp.</em></h2>
+      <p>Toque em + para adicionar cada item ao pedido. O total aparece na hora e o pedido chega pronto no WhatsApp.</p>
+    </div>
+
+    <div class="grupo">
+      <div class="ghead"><span class="num">01</span><h3>Lanches</h3><span>Hambúrguer artesanal, cheddar cremoso e bacon</span></div>
+      <div class="item mrow" data-id="lanche-cheddar" data-name="Cheddar Bacon" data-price="20.00">
+        <img class="mthumb" src="foto-lanche.svg" alt="Cheddar Bacon, foto ilustrativa">
+        <div><h4>Cheddar Bacon</h4><p>Pão brioche, maionese, hambúrguer artesanal, cheddar cremoso e bacon em fatias.</p></div>
+        <div class="mright"><span class="price">R$ 20,00</span><div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button></div></div>
+      </div>
+      <div class="item mrow" data-id="lanche-duplo" data-name="Duplo Cheddar Bacon" data-price="25.00">
+        <img class="mthumb" src="foto-lanche.svg" alt="Duplo Cheddar Bacon, foto ilustrativa">
