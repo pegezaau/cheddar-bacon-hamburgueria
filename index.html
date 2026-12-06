@@ -78,7 +78,7 @@ section{padding:34px 0}
 .stepper button:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 .stepper .qty{font-size:16px;font-weight:800;min-width:22px;text-align:center;color:#fff}
 .foto-note{font-size:12px;color:#c9b8a4;margin-top:16px}
-  .monte{background:rgba(242,169,0,.12);border:1px solid rgba(242,169,0,.4);border-radius:14px;padding:14px 16px;margin:18px 0 4px}
+.monte{background:rgba(242,169,0,.12);border:1px solid rgba(242,169,0,.4);border-radius:14px;padding:14px 16px;margin:18px 0 4px}
 .monte b{color:var(--gold);font-size:15px}
 .monte p{font-size:14px;color:#e5d9c8;margin-top:4px}
 /* carrinho */
@@ -118,7 +118,7 @@ section{padding:34px 0}
 .diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .diff-item{padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--ivory)}
 .diff-item .ic{width:38px;height:38px;border-radius:10px;background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
-  .diff-item .ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.diff-item .ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .diff-item h3{font-size:17px;margin-bottom:6px}
 .diff-item p{font-size:13px;color:var(--mut)}
 /* faq */
@@ -277,8 +277,8 @@ section{padding:32px 0}
     <div class="cart" id="carrinho">
       <h3>Seu pedido</h3>
       <p class="cart-sub">Os itens que você adicionar aparecem aqui, com o total. Depois é só enviar no WhatsApp.</p>
-      <div id="cartItems"><p class="cart-empty">Nenhum item ainda. Toque em + no cardápio para montar seu pedido.</p>p></div>div>
-      <div class="cart-total" id="cartTotal" style="display:none"><span>Total</span><b id="totalValue">R$ 0,00</b>b></div
+      <div id="cartItems"><p class="cart-empty">Nenhum item ainda. Toque em + no cardápio para montar seu pedido.</p></div>
+      <div class="cart-total" id="cartTotal" style="display:none"><span>Total</span><b id="totalValue">R$ 0,00</b></div>
       <label for="cNome">Seu nome</label>
       <input id="cNome" type="text" placeholder="Como posso te chamar?">
       <label>Forma de pagamento</label>
@@ -318,3 +318,205 @@ section{padding:32px 0}
     </div>
     <div class="info-row">
       <div class="info-cell"><b>WhatsApp</b><span><a href="https://wa.me/5534997898790" target="_blank" rel="noopener">(34) 99789-8790</a></span></div>
+      <div class="info-cell"><b>Instagram</b><span>@cheddarebaconhamburgueria</span></div>
+      <div class="info-cell"><b>Cidade</b><span>Uberaba/MG</span></div>
+      <div class="info-cell"><b>Pagamento</b><span>Pix, Dinheiro ou Cartão</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="diff">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por que pedir aqui</span>
+      <h2>Direto, sem <em>complicação.</em></h2>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Pedido no WhatsApp</h3>
+        <p>O pedido chega organizado no WhatsApp do negócio, com itens, quantidades e total.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3>Pagamento flexível</h3>
+        <p>Pix, Dinheiro ou Cartão, você escolhe na hora do pedido.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>Preço fechado</h3>
+        <p>Todos os preços estão no cardápio. O total aparece antes de você enviar o pedido.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Sem aplicativo</h3>
+        <p>Nada para baixar e nenhum cadastro. É só escolher, montar e enviar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas que todo mundo <em>faz.</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button">Como faço o pedido?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Escolha os itens no cardápio, toque em + para ajustar a quantidade e depois toque em Pedir no WhatsApp. O pedido chega pronto no WhatsApp da Cheddar Bacon Hamburgueria, com itens, quantidades e total.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Como pago o pedido?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Você escolhe na hora do pedido: Pix, Dinheiro ou Cartão. O pagamento é combinado no WhatsApp.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">O que acompanha os lanches?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Todos os lanches acompanham ketchup e maionese Heinz.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">O que vem nos combos?<span class="plus">+</span></button>
+        <div class="faq-a"><p>O Combo Individual tem 1 lanche e uma porção de fritas com cheddar e bacon. O Combo Duplo tem 2 lanches e uma porção de fritas com cheddar e bacon. O Combo Família tem 4 lanches com hambúrguer artesanal, cheddar e bacon.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Preciso baixar algum aplicativo?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Não. O pedido é feito aqui mesmo, no cardápio, e enviado pelo WhatsApp. Não precisa baixar nada nem fazer cadastro.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Peça pelo <em>WhatsApp.</em></h2>
+      <div style="margin-top:26px">
+        <div class="c-item"><b>WhatsApp</b><span><a href="https://wa.me/5534997898790" target="_blank" rel="noopener">(34) 99789-8790</a></span></div>
+        <div class="c-item"><b>Instagram</b><span>@cheddarebaconhamburgueria</span></div>
+        <div class="c-item"><b>Cidade</b><span>Uberaba/MG</span></div>
+        <div class="c-item"><b>Pagamento</b><span>Pix, Dinheiro ou Cartão</span></div>
+      </div>
+    </div>
+    <div class="pix-box">
+      <h3>Monte seu pedido no cardápio</h3>
+      <p>O pedido chega pronto no WhatsApp, com itens, quantidades e total. Pagamento por Pix.</p>
+      <a class="btn fire" href="#cardapio"><span>Ver o cardápio</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="foot-brand"><img src="logo-cheddar.svg" alt="Logotipo Cheddar Bacon Hamburgueria"><br><b>Cheddar Bacon Hamburgueria</b><br>Lanches<br>Uberaba/MG</div>
+      <div>WhatsApp (34) 99789-8790<br>Instagram @cheddarebaconhamburgueria</div>
+      <div>Cheddar Bacon R$ 20,00 &middot; Duplo R$ 25,00 &middot; Picles R$ 23,00<br>Combos R$ 25,00 a R$ 75,00</div>
+    </div>
+    <div class="ft-bottom">© 2026 Cheddar Bacon Hamburgueria, Uberaba/MG. Site de demonstração.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5534997898790?text=Ol%C3%A1%2C%20Cheddar%20Bacon%20Hamburgueria%2C%20tudo%20bem%3F%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Pedir no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg></a>
+
+<script>
+var WA_NUMBER = '5534997898790';
+function fmt(v){ return 'R$ ' + v.toFixed(2).replace('.', ','); }
+var cart = {};
+function items(){ return Array.prototype.slice.call(document.querySelectorAll('.item')); }
+function refreshCart(){
+  var box = document.getElementById('cartItems');
+  var totalBox = document.getElementById('cartTotal');
+  var lines = [];
+  var total = 0;
+  items().forEach(function(el){
+    var id = el.getAttribute('data-id');
+    var q = cart[id] || 0;
+    if(q > 0){
+      var name = el.getAttribute('data-name');
+      var price = parseFloat(el.getAttribute('data-price'));
+      var line = price * q;
+      total += line;
+      lines.push('<div class="cart-line"><span><span class="cl-name">' + name + '</span> <span class="cl-qty">x' + q + '</span></span><span><span class="cl-total">' + fmt(line) + '</span> <button type="button" class="cl-rm" data-rm="' + id + '" aria-label="Remover item">Remover</button></span></div>');
+    }
+  });
+  if(lines.length === 0){
+    box.innerHTML = '<p class="cart-empty">Nenhum item ainda. Toque em + no cardápio para montar seu pedido.</p>';
+    totalBox.style.display = 'none';
+  } else {
+    box.innerHTML = lines.join('');
+    document.getElementById('totalValue').textContent = fmt(total);
+    totalBox.style.display = 'flex';
+  }
+  document.querySelectorAll('.cl-rm').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-rm');
+      cart[id] = 0;
+      var el = document.querySelector('.item[data-id="' + id + '"]');
+      if(el){ el.querySelector('.qty').textContent = '0'; }
+      refreshCart();
+    });
+  });
+}
+items().forEach(function(el){
+  var id = el.getAttribute('data-id');
+  cart[id] = 0;
+  el.querySelector('.plus').addEventListener('click', function(){
+    cart[id]++;
+    el.querySelector('.qty').textContent = cart[id];
+    refreshCart();
+  });
+  el.querySelector('.minus').addEventListener('click', function(){
+    if(cart[id] > 0){ cart[id]--; }
+    el.querySelector('.qty').textContent = cart[id];
+    refreshCart();
+  });
+});
+document.getElementById('orderBtn').addEventListener('click', function(){
+  var nome = document.getElementById('cNome').value.trim();
+  var parts = [];
+  var total = 0;
+  items().forEach(function(el){
+    var id = el.getAttribute('data-id');
+    var q = cart[id] || 0;
+    if(q > 0){
+      var name = el.getAttribute('data-name');
+      var price = parseFloat(el.getAttribute('data-price'));
+      var line = price * q;
+      total += line;
+      parts.push(q + 'x ' + name + ' - ' + fmt(line));
+    }
+  });
+  if(parts.length === 0){
+    alert('Escolha ao menos um item do cardápio para montar seu pedido.');
+    document.getElementById('cardapio').scrollIntoView({behavior:'smooth'});
+    return;
+  }
+  var texto = 'Olá, Cheddar Bacon Hamburgueria, tudo bem? Quero fazer um pedido:';
+  if(nome){ texto += '\nMeu nome é ' + nome + '.'; }
+  texto += '\n\n' + parts.join('\n');
+  texto += '\n\nTotal: ' + fmt(total);
+  var pagto = document.querySelector('input[name="pagto"]:checked');
+  texto += '\nPagamento: ' + (pagto ? pagto.value : 'Pix');
+  var obs = document.getElementById('cObs').value.trim();
+  if(obs){ texto += '\nObservações: ' + obs; }
+  window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(texto), '_blank');
+});
+document.getElementById('menuBtn').addEventListener('click', function(){
+  document.getElementById('mainNav').classList.toggle('open');
+});
+document.querySelectorAll('#mainNav a').forEach(function(a){
+  a.addEventListener('click', function(){ document.getElementById('mainNav').classList.remove('open'); });
+});
+document.querySelectorAll('.faq-item').forEach(function(item){
+  item.querySelector('.faq-q').addEventListener('click', function(){
+    var ans = item.querySelector('.faq-a');
+    var open = item.classList.toggle('open');
+    ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0';
+  });
+});
+</script>
+</body>
+</html>
