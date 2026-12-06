@@ -238,3 +238,83 @@ section{padding:32px 0}
       </div>
       <div class="item mrow" data-id="lanche-duplo" data-name="Duplo Cheddar Bacon" data-price="25.00">
         <img class="mthumb" src="foto-lanche.svg" alt="Duplo Cheddar Bacon, foto ilustrativa">
+        <div><h4>Duplo Cheddar Bacon</h4><p>Pão brioche, maionese, dois hambúrgueres artesanais, cheddar cremoso e bacon em fatias.</p></div>
+        <div class="mright"><span class="price">R$ 25,00</span><div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button></div></div>
+      </div>
+      <div class="item mrow" data-id="lanche-picles" data-name="Picles Cheddar Bacon" data-price="23.00">
+        <img class="mthumb" src="foto-lanche.svg" alt="Picles Cheddar Bacon, foto ilustrativa">
+        <div><h4>Picles Cheddar Bacon</h4><p>Pão brioche, maionese, picles em rodelas, hambúrguer artesanal, cheddar cremoso e bacon em fatias.</p></div>
+        <div class="mright"><span class="price">R$ 23,00</span><div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button></div></div>
+      </div>
+    </div>
+
+    <div class="monte">
+      <b>Acompanha ketchup e maionese Heinz</b>
+      <p>Todos os lanches acompanham sachês de ketchup e maionese Heinz.</p>
+    </div>
+
+    <div class="grupo">
+      <div class="ghead"><span class="num">02</span><h3>Combos</h3><span>Lanche e fritas com cheddar e bacon</span></div>
+      <div class="item mrow" data-id="combo-individual" data-name="Combo Individual" data-price="25.00">
+        <img class="mthumb" src="foto-combo.svg" alt="Combo Individual, foto ilustrativa">
+        <div><h4>Combo Individual</h4><p>1 lanche com hambúrguer artesanal, cheddar e bacon, e uma porção de fritas com cheddar e bacon.</p></div>
+        <div class="mright"><span class="price">R$ 25,00</span><div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button></div></div>
+      </div>
+      <div class="item mrow" data-id="combo-duplo" data-name="Combo Duplo" data-price="50.00">
+        <img class="mthumb" src="foto-combo.svg" alt="Combo Duplo, foto ilustrativa">
+        <div><h4>Combo Duplo</h4><p>2 lanches com hambúrguer artesanal, cheddar e bacon, e uma porção de fritas com cheddar e bacon.</p></div>
+        <div class="mright"><span class="price">R$ 50,00</span><div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button></div></div>
+      </div>
+      <div class="item mrow" data-id="combo-familia" data-name="Combo Família" data-price="75.00">
+        <img class="mthumb" src="foto-combo.svg" alt="Combo Família, foto ilustrativa">
+        <div><h4>Combo Família</h4><p>4 lanches com hambúrguer artesanal, cheddar e bacon.</p></div>
+        <div class="mright"><span class="price">R$ 75,00</span><div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button></div></div>
+      </div>
+    </div>
+
+    <p class="foto-note">Fotos ilustrativas.</p>
+
+    <div class="cart" id="carrinho">
+      <h3>Seu pedido</h3>
+      <p class="cart-sub">Os itens que você adicionar aparecem aqui, com o total. Depois é só enviar no WhatsApp.</p>
+      <div id="cartItems"><p class="cart-empty">Nenhum item ainda. Toque em + no cardápio para montar seu pedido.</p>p></div>div>
+      <div class="cart-total" id="cartTotal" style="display:none"><span>Total</span><b id="totalValue">R$ 0,00</b>b></div
+      <label for="cNome">Seu nome</label>
+      <input id="cNome" type="text" placeholder="Como posso te chamar?">
+      <label>Forma de pagamento</label>
+      <div class="pay-opt">
+        <label><input type="radio" name="pagto" value="Pix" checked> Pix</label>
+        <label><input type="radio" name="pagto" value="Dinheiro"> Dinheiro</label>
+        <label><input type="radio" name="pagto" value="Cartão"> Cartão</label>
+      </div>
+      <p class="pay-note">Escolha na hora do pedido. O pagamento é combinado no WhatsApp.</p>
+      <label for="cObs">Observações <span class="opt">(opcional)</span></label>
+      <textarea id="cObs" rows="3" placeholder="Ex.: tirar a cebola, ponto da carne..."></textarea>
+      <button class="btn fire" id="orderBtn" type="button"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Pedir no WhatsApp</span></button>
+      <p class="pix-note">Os detalhes do pedido são combinados no WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do cardápio ao WhatsApp, <em>em 3 passos.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Escolha no cardápio</h3>
+        <p>Veja os lanches e os combos, com o preço de cada item.</p>
+      </div>
+      <div class="step">
+        <h3>Monte o pedido</h3>
+        <p>Toque em + para adicionar a quantidade de cada item. O total aparece na hora.</p>
+      </div>
+      <div class="step">
+        <h3>Envie no WhatsApp</h3>
+        <p>Toque em Pedir no WhatsApp e o pedido chega pronto, com o total, a forma de pagamento e as observações.</p>
+      </div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><b>WhatsApp</b><span><a href="https://wa.me/5534997898790" target="_blank" rel="noopener">(34) 99789-8790</a></span></div>
